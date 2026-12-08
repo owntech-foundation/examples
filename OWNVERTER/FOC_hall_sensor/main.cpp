@@ -285,8 +285,7 @@ inline void retrieve_analog_datas()
 
 	meas_data = shield.sensors.getLatestValue(I_HIGH);
 	if (meas_data != NO_VALUE) {
-		/* Sign is negative because of the way hardware sensor is routed */
-		I_high = -meas_data;
+		I_high = meas_data;
 	}
 
 	meas_data = shield.sensors.getLatestValue(V1_LOW);
